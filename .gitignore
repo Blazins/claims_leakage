@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/*
+data/processed/*
+data/validation/*
+data/analysis_ready/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/validation/.gitkeep
+!data/analysis_ready/.gitkeep
+
+# Environment and secrets
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
