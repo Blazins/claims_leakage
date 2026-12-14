@@ -7,6 +7,7 @@ __pycache__/
 .ipynb_checkpoints/
 
 # Data
+/data/
 data/raw/*
 data/processed/*
 data/validation/*
