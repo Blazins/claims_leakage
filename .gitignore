@@ -28,3 +28,10 @@ data/analysis_ready/*
 # Temporary files
 *.log
 *.tmp
+
+# Working notes
+/data/README.md
+
+# Generated report outputs and figures
+/reports/
+/notebooks/reports/
